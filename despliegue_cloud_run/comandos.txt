@@ -1,0 +1,12 @@
+gcloud builds submit --tag gcr.io/mlops12-469915/pipeline-job-runner
+
+
+
+gcloud run jobs create run-pipeline-job \
+  --image gcr.io/mlops12-469915/pipeline-job-runner \
+  --region us-central1 \
+  --service-account jobrunner@mlops12-469915.iam.gserviceaccount.com
+
+
+
+
